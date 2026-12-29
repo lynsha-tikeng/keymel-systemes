@@ -1,0 +1,5 @@
+# Adresse actuelle : https://www.keymel-systems.workers.dev (à remplacer si vous achetez un nom de domaine).
+User-agent: *
+Allow: /
+
+Sitemap: https://www.keymel-systems.workers.dev/sitemap.xml

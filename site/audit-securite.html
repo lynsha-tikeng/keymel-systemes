@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Audit et sécurisation à Douala · Keymel Systems</title>
+  <meta name="description" content="Audit et sécurisation pour les PME de Douala : diagnostic gratuit, sécurisation des serveurs et des accès, pare-feu, VPN, surveillance de la sécurité.">
+  <meta name="theme-color" content="#0b1b33">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+
+  <!-- Adresse actuelle : https://www.keymel-systems.workers.dev (gratuite, Cloudflare).
+       Si vous achetez un nom de domaine, remplacez-la dans toutes les pages, sitemap.xml et robots.txt (voir README.md). -->
+  <link rel="canonical" href="https://www.keymel-systems.workers.dev/audit-securite">
+
+  <!-- Aperçu lors d'un partage (WhatsApp, Facebook, LinkedIn) -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:site_name" content="Keymel Systems">
+  <meta property="og:title" content="Audit et sécurisation à Douala · Keymel Systems">
+  <meta property="og:description" content="Audit et sécurisation pour les PME de Douala : diagnostic gratuit, sécurisation des serveurs et des accès, pare-feu, VPN, surveillance de la sécurité.">
+  <meta property="og:url" content="https://www.keymel-systems.workers.dev/audit-securite">
+  <meta property="og:image" content="https://www.keymel-systems.workers.dev/assets/img/partage.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Logo Keymel Systems : un pangolin enroulé autour d'une clé dorée">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="favicon.ico" sizes="32x32">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+
+  <link rel="preload" href="assets/fonts/sora-800.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/inter-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/main.js"></script>
+  <!-- Données structurées pour Google -->
+  <script type="application/ld+json">
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "Audit et sécurisation",
+    "description": "Audit et sécurisation pour les PME de Douala : diagnostic gratuit, sécurisation des serveurs et des accès, pare-feu, VPN, surveillance de la sécurité.",
+    "serviceType": "Audit et sécurisation",
+    "url": "https://www.keymel-systems.workers.dev/audit-securite",
+    "areaServed": {
+      "@type": "City",
+      "name": "Douala"
+    },
+    "provider": {
+      "@type": "ProfessionalService",
+      "@id": "https://www.keymel-systems.workers.dev/#entreprise",
+      "name": "Keymel Systems"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Le diagnostic est-il vraiment gratuit ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Oui. Vous recevez le rapport sans engagement. Pour les corrections qui suivent, vous recevez un devis selon vos besoins, et vous restez libre de les faire avec Keymel Systems, avec quelqu'un d'autre, ou plus tard."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Que devient ce que vous trouvez chez nous ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Tout reste confidentiel. Le rapport vous est remis à vous seul, et aucune faille trouvée chez un client n'est jamais publiée."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Pouvez-vous garantir qu'on ne sera jamais piraté ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Non, et personne ne peut le garantir honnêtement. Le but est de réduire fortement les risques, et de vous permettre de repartir vite si un problème arrive."
+        }
+      }
+    ]
+  }
+]
+  </script>
+</head>
+<body class="page-pole pole--or">
+  <!-- Icônes : dessinées une fois ici, réutilisées dans la page avec <use href="#i-..."> -->
+  <svg xmlns="http://www.w3.org/2000/svg" class="visuellement-cache" aria-hidden="true" focusable="false">
+    <defs>
+      <symbol id="i-message" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 11.5a8.5 8.5 0 0 1-12.4 7.6L3.5 20.5l1.4-4.4A8.5 8.5 0 1 1 20.5 11.5z"/><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5l1-1.5-2-1-1 .8a4 4 0 0 1-1.8-1.8l.8-1-1-2z"/></symbol>
+      <symbol id="i-bouclier" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 5-3.4 8.2-8 9-4.6-.8-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></symbol>
+      <symbol id="i-coche" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></symbol>
+      <symbol id="i-wifi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 8.8a15 15 0 0 1 20 0"/><path d="M5.2 12.3a10.5 10.5 0 0 1 13.6 0"/><path d="M8.5 15.7a5.5 5.5 0 0 1 7 0"/><circle cx="12" cy="19.2" r="1"/></symbol>
+      <symbol id="i-nuage" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 19h10.5a4.5 4.5 0 0 0 .6-9A6.5 6.5 0 0 0 5.6 9.4 4.8 4.8 0 0 0 7 19z"/></symbol>
+      <symbol id="i-cadenas" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/><path d="M12 15v2"/></symbol>
+      <symbol id="i-site" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18"/><path d="M6.5 6.5h.01M9 6.5h.01"/><path d="M7 13h6M7 16h10"/></symbol>
+      <symbol id="i-poste" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></symbol>
+      <symbol id="i-sauvegarde" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="6" rx="8" ry="3"/><path d="M4 6v6c0 1.7 3.6 3 8 3s8-1.3 8-3V6"/><path d="M4 12v6c0 1.7 3.6 3 8 3s8-1.3 8-3v-6"/></symbol>
+      <symbol id="i-personne" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></symbol>
+      <symbol id="i-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></symbol>
+      <symbol id="i-tel" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></symbol>
+      <symbol id="i-lieu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></symbol>
+      <symbol id="i-horloge" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+      <symbol id="i-lien" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10v7M8 7v.01M12 17v-4a2.5 2.5 0 0 1 5 0v4M12 10v7"/></symbol>
+      <symbol id="i-rapport" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6M8 13h8M8 17h5"/></symbol>
+      <symbol id="i-alerte" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10.3 3.9L2 18a2 2 0 0 0 1.7 3h16.6a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/><path d="M12 9v4M12 17h.01"/></symbol>
+      <symbol id="i-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+      <symbol id="i-fermer" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+      <symbol id="i-serveur" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="7" rx="2"/><rect x="3" y="14" width="18" height="7" rx="2"/><path d="M7 6.5h.01M7 17.5h.01M11 6.5h6M11 17.5h6"/></symbol>
+      <symbol id="i-reglage" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h9M19 6h1M4 12h3M13 12h7M4 18h11M21 18h-1"/><circle cx="16" cy="6" r="2.5"/><circle cx="10" cy="12" r="2.5"/><circle cx="18" cy="18" r="2.5"/></symbol>
+      <symbol id="i-camera" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="13" height="12" rx="2"/><path d="M15 10l6-3v10l-6-3z"/><circle cx="8.5" cy="12" r="2.5"/></symbol>
+      <symbol id="i-outil" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></symbol>
+      <symbol id="i-fleche" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+      <symbol id="i-cadeau" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6"/><path d="M9 15l2 2 4-4"/></symbol>
+    </defs>
+  </svg>
+
+  <a class="lien-evitement" href="#contenu">Aller au contenu</a>
+
+  <!-- ================= EN-TÊTE (identique sur toutes les pages) ================= -->
+  <header class="entete">
+    <div class="conteneur entete__barre">
+      <a class="marque" href="index.html" aria-label="Keymel Systems, accueil">
+        <img src="assets/img/logo-fond-sombre.svg" alt="" width="40" height="40">
+        <span class="marque__nom" aria-hidden="true"><b>keymel</b> <span>systems</span></span>
+      </a>
+
+      <nav class="menu" id="menu" aria-label="Menu principal">
+        <ul>
+          <li class="a-sous-menu">
+            <a href="index.html#services">Services</a>
+            <ul class="sous-menu">
+              <li><a href="audit-securite.html"><svg aria-hidden="true" focusable="false"><use href="#i-bouclier"/></svg>Audit et sécurisation</a></li>
+              <li><a href="infrastructures.html"><svg aria-hidden="true" focusable="false"><use href="#i-serveur"/></svg>Infrastructures réseau et système</a></li>
+              <li><a href="sites-web.html"><svg aria-hidden="true" focusable="false"><use href="#i-site"/></svg>Création de sites web</a></li>
+              <li><a href="services-informatiques.html"><svg aria-hidden="true" focusable="false"><use href="#i-reglage"/></svg>Maintenance et services informatiques</a></li>
+            </ul>
+          </li>
+          <li><a href="index.html#diagnostic">Diagnostic gratuit</a></li>
+          <li><a href="a-propos.html">À propos</a></li>
+          <li><a href="realisations.html">Réalisations</a></li>
+          <li><a href="index.html#conseils">Conseils</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="entete__actions">
+        <a class="bouton-entete" href="https://wa.me/237692806021?text=Bonjour%20Keymel%20Systems%2C%20j%27ai%20une%20question." rel="noopener" aria-label="Écrire sur WhatsApp">
+          <svg aria-hidden="true" focusable="false"><use href="#i-message"/></svg>
+          <span class="bouton-entete__texte">WhatsApp</span>
+        </a>
+        <button class="menu-bouton" type="button" aria-controls="menu" aria-expanded="false" aria-label="Ouvrir le menu">
+          <svg class="icone-menu" aria-hidden="true" focusable="false"><use href="#i-menu"/></svg>
+          <svg class="icone-fermer" aria-hidden="true" focusable="false"><use href="#i-fermer"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="contenu">
+    <!-- ================= 1. LE PROBLÈME ================= -->
+    <section class="accueil accueil--pole accueil--photo" aria-labelledby="titre-page">
+      <div class="fond-photo" aria-hidden="true"><img src="assets/img/photos/audit-800.webp" srcset="assets/img/photos/audit-800.webp 800w, assets/img/photos/audit-1600.webp 1600w" sizes="100vw" width="1600" height="900" alt="" fetchpriority="high" decoding="async"></div>
+      <div class="conteneur accueil__contenu" data-profondeur>
+        <nav class="fil" aria-label="Fil d'Ariane">
+          <ol>
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="index.html#services">Services</a></li>
+            <li aria-current="page">Audit et sécurisation</li>
+          </ol>
+        </nav>
+        <div class="pole-entete">
+          <svg class="pole-entete__icone" aria-hidden="true" focusable="false"><use href="#i-bouclier"/></svg>
+          <div>
+            <span class="surtitre">Pôle 1 sur 4</span>
+            <h1 id="titre-page">Audit et sécurisation</h1>
+          </div>
+        </div>
+        <p class="pole-entete__accroche">«&nbsp;Votre entreprise est-elle vraiment protégée&nbsp;?&nbsp;»</p>
+        <p class="accueil__phrase">Un mot de passe partagé, un ancien employé qui a encore accès, un faux message qui imite votre banque&nbsp;: la plupart des incidents commencent par des failles simples, que personne n'a vérifiées. Le jour où ça arrive, l'activité s'arrête et la confiance des clients en prend un coup.</p>
+        <div class="accueil__boutons">
+          <a class="bouton bouton--or" href="https://wa.me/237692806021?text=Bonjour%20Keymel%20Systems%2C%20je%20souhaite%20demander%20un%20diagnostic%20gratuit%20et%20des%20informations%20sur%20l%27audit%20et%20la%20s%C3%A9curisation." rel="noopener"><svg aria-hidden="true" focusable="false"><use href="#i-message"/></svg>En parler sur WhatsApp</a>
+          <a class="bouton bouton--contour" href="https://wa.me/237692806021?text=Bonjour%20Keymel%20Systems%2C%20je%20souhaite%20demander%20un%20diagnostic%20gratuit%20pour%20mon%20entreprise." rel="noopener">Demander un diagnostic gratuit</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 2. CE QUE KEYMEL SYSTEMS FAIT ================= -->
+    <section class="section" aria-labelledby="titre-fait">
+      <div class="conteneur">
+        <div class="intro">
+          <span class="surtitre">La solution</span>
+          <h2 id="titre-fait">Ce que Keymel Systems fait pour vous</h2>
+        </div>
+        <div class="principaux">
+          <article class="principal">
+            <svg aria-hidden="true" focusable="false"><use href="#i-rapport"/></svg>
+            <h3>Diagnostic informatique et sécurité, gratuit</h3>
+            <p>Un état des lieux de votre informatique, avec un rapport clair&nbsp;: ce qui va bien, ce qui vous expose, et ce qu'il faut faire en priorité. C'est le point de départ, sans engagement.</p>
+          </article>
+          <article class="principal">
+            <svg aria-hidden="true" focusable="false"><use href="#i-cadenas"/></svg>
+            <h3>Sécurisation des serveurs, des accès, du Wi-Fi et des mots de passe</h3>
+            <p>Chaque employé a son propre compte et n'accède qu'à ce dont il a besoin. Le Wi-Fi est protégé, les mots de passe sont solides, et quand quelqu'un part, son accès est coupé.</p>
+          </article>
+          <article class="principal">
+            <svg aria-hidden="true" focusable="false"><use href="#i-alerte"/></svg>
+            <h3>Surveillance de la sécurité</h3>
+            <p>Installation d'un outil de type SIEM, qui rassemble les alertes de sécurité de votre entreprise pour repérer ce qui est anormal. Vous recevez les alertes importantes et un rapport régulier, à une fréquence convenue avec vous.</p>
+          </article>
+        </div>
+        <div class="aussi">
+          <h3>Et aussi</h3>
+          <ul>
+            <li><strong>Pare-feu</strong>&nbsp;: le «&nbsp;gardien&nbsp;» placé entre Internet et votre réseau, qui bloque ce qui n'est pas autorisé.</li>
+            <li><strong>Accès à distance sécurisé (VPN)</strong>&nbsp;: pour travailler depuis chez vous ou en déplacement comme si vous étiez au bureau, par une connexion chiffrée.</li>
+            <li><strong>Sensibilisation du personnel au phishing et aux arnaques</strong>&nbsp;: le phishing, ce sont les faux messages qui imitent une banque, un opérateur ou un fournisseur pour voler des codes ou de l'argent.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ================= UNE MÉTHODE RECONNUE (page Audit uniquement) =================
+         Ne jamais écrire que Keymel Systems est certifiée ou conforme, ni qu'elle délivre une certification.
+         Aucun logo ISO ou NIST. -->
+    <section class="section section--claire" aria-labelledby="titre-methode">
+      <div class="conteneur">
+        <div class="methode">
+          <span class="surtitre">Une méthode reconnue</span>
+          <h2 id="titre-methode">Des diagnostics qui s'appuient sur des références internationales</h2>
+          <p>Les diagnostics de Keymel Systems s'inspirent du cadre <strong>NIST CSF 2.0</strong> et des bonnes pratiques de la norme <strong>ISO/IEC 27001</strong>.</p>
+          <p class="definition">Le NIST CSF 2.0 est un guide gratuit publié par l'institut américain des normes et de la technologie (NIST). Il aide les entreprises de toutes tailles à organiser leur sécurité. ISO/IEC 27001 est une norme internationale qui décrit comment bien organiser la protection des informations d'une entreprise.</p>
+          <h3>Les 6 fonctions du NIST, en mots simples</h3>
+          <ol class="fonctions">
+            <li><strong>Gouverner</strong><span>Décider qui est responsable de la sécurité, et avec quelles règles.</span></li>
+            <li><strong>Identifier</strong><span>Savoir ce que vous avez à protéger (ordinateurs, données, comptes) et quels sont les risques.</span></li>
+            <li><strong>Protéger</strong><span>Mettre en place les protections&nbsp;: mots de passe, mises à jour, sauvegardes, droits d'accès.</span></li>
+            <li><strong>Détecter</strong><span>Repérer vite quand quelque chose d'anormal se passe.</span></li>
+            <li><strong>Répondre</strong><span>Savoir quoi faire, et qui prévenir, quand un incident arrive.</span></li>
+            <li><strong>Rétablir</strong><span>Remettre l'activité en marche, puis tirer les leçons de l'incident.</span></li>
+          </ol>
+          <p class="methode__note">Ces références servent de méthode de travail, pour passer en revue votre sécurité sans oublier d'étape. Le diagnostic n'est pas un audit de certification.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 3. LES ÉTAPES ================= -->
+    <section class="section section--nuit" aria-labelledby="titre-etapes">
+      <div class="conteneur">
+        <div class="intro">
+          <span class="surtitre">Les étapes</span>
+          <h2 id="titre-etapes">Comment ça se passe</h2>
+          <p>Vous savez à chaque étape ce qui se passe, et vous gardez la décision.</p>
+        </div>
+        <ol class="etapes">
+          <li class="etape">
+            <h3>Échange</h3>
+            <p>Vous écrivez sur WhatsApp ou vous appelez, et vous expliquez ce qui vous inquiète.</p>
+          </li>
+          <li class="etape">
+            <h3>Visite et analyse</h3>
+            <p>Observation sur place de votre réseau, de vos ordinateurs, de vos serveurs et de vos accès.</p>
+          </li>
+          <li class="etape">
+            <h3>Rapport</h3>
+            <p>Un rapport clair, sans jargon, avec les points classés du plus urgent au moins urgent.</p>
+          </li>
+          <li class="etape">
+            <h3>Sécurisation</h3>
+            <p>Les corrections que vous choisissez, sur devis selon vos besoins.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ================= 4. CE QUE VOUS RECEVEZ ================= -->
+    <section class="section section--claire" aria-labelledby="titre-recoit">
+      <div class="conteneur recoit-grille">
+        <div class="intro">
+          <span class="surtitre">Ce que vous recevez</span>
+          <h2 id="titre-recoit">À la fin, vous avez entre les mains</h2>
+          <p>Pas de prix affiché&nbsp;: chaque intervention fait l'objet d'un devis selon vos besoins.</p>
+        </div>
+        <ul class="recoit">
+            <li><svg aria-hidden="true" focusable="false"><use href="#i-coche"/></svg><span>Un rapport clair, écrit pour un chef d'entreprise, remis à vous seul.</span></li>
+            <li><svg aria-hidden="true" focusable="false"><use href="#i-coche"/></svg><span>Un plan d'action avec les priorités&nbsp;: quoi faire d'abord, et pourquoi.</span></li>
+            <li><svg aria-hidden="true" focusable="false"><use href="#i-coche"/></svg><span>Un devis selon vos besoins pour les corrections, que vous êtes libre d'accepter ou non.</span></li>
+            <li><svg aria-hidden="true" focusable="false"><use href="#i-coche"/></svg><span>Après la sécurisation, un récapitulatif des changements effectués.</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ================= 5. QUESTIONS FRÉQUENTES ================= -->
+    <section class="section" aria-labelledby="titre-faq">
+      <div class="conteneur">
+        <div class="intro">
+          <span class="surtitre">Questions fréquentes</span>
+          <h2 id="titre-faq">Vos questions sur ce pôle</h2>
+        </div>
+        <div class="faq">
+          <details>
+            <summary>Le diagnostic est-il vraiment gratuit&nbsp;?</summary>
+            <div><p>Oui. Vous recevez le rapport sans engagement. Pour les corrections qui suivent, vous recevez un devis selon vos besoins, et vous restez libre de les faire avec Keymel Systems, avec quelqu'un d'autre, ou plus tard.</p></div>
+          </details>
+          <details>
+            <summary>Que devient ce que vous trouvez chez nous&nbsp;?</summary>
+            <div><p>Tout reste confidentiel. Le rapport vous est remis à vous seul, et aucune faille trouvée chez un client n'est jamais publiée.</p></div>
+          </details>
+          <details>
+            <summary>Pouvez-vous garantir qu'on ne sera jamais piraté&nbsp;?</summary>
+            <div><p>Non, et personne ne peut le garantir honnêtement. Le but est de réduire fortement les risques, et de vous permettre de repartir vite si un problème arrive.</p></div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 6. APPEL À L'ACTION ================= -->
+    <section class="section section--nuit appel" aria-labelledby="titre-appel">
+      <div class="conteneur">
+        <h2 id="titre-appel">Parlons de votre entreprise</h2>
+        <p>Votre message est déjà prêt dans WhatsApp&nbsp;: il ne reste qu'à l'envoyer.</p>
+        <a class="bouton bouton--or" href="https://wa.me/237692806021?text=Bonjour%20Keymel%20Systems%2C%20je%20souhaite%20demander%20un%20diagnostic%20gratuit%20et%20des%20informations%20sur%20l%27audit%20et%20la%20s%C3%A9curisation." rel="noopener"><svg aria-hidden="true" focusable="false"><use href="#i-message"/></svg>Écrire sur WhatsApp</a>
+        <a class="appel__lien" href="contact.html?pole=audit">Ou remplir le formulaire de contact</a>
+      </div>
+    </section>
+
+    <!-- ================= LES AUTRES PÔLES ================= -->
+    <section class="section section--claire" aria-labelledby="titre-autres">
+      <div class="conteneur">
+        <h2 id="titre-autres" class="titre-petit">Les autres pôles</h2>
+        <ul class="autres-poles">
+          <li class="pole--cyan"><a href="infrastructures.html"><svg aria-hidden="true" focusable="false"><use href="#i-serveur"/></svg><span>Infrastructures réseau et système</span></a></li>
+          <li class="pole--clair"><a href="sites-web.html"><svg aria-hidden="true" focusable="false"><use href="#i-site"/></svg><span>Création de sites web</span></a></li>
+          <li class="pole--moyen"><a href="services-informatiques.html"><svg aria-hidden="true" focusable="false"><use href="#i-reglage"/></svg><span>Maintenance et services informatiques</span></a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= PIED DE PAGE (identique sur toutes les pages) ================= -->
+  <footer class="pied">
+    <div class="conteneur">
+      <div class="pied__grille">
+        <div>
+          <a class="marque" href="index.html" aria-label="Keymel Systems, accueil">
+            <img src="assets/img/logo-fond-sombre.svg" alt="" width="40" height="40">
+            <span class="marque__nom" aria-hidden="true"><b>keymel</b> <span>systems</span></span>
+          </a>
+          <p>Réseau, cloud et sécurité pour les PME de Douala. Présenté par Lynsha Tikeng.</p>
+        </div>
+        <div>
+          <h2>Services</h2>
+          <ul>
+            <li><a href="audit-securite.html">Audit et sécurisation</a></li>
+            <li><a href="infrastructures.html">Infrastructures réseau et système</a></li>
+            <li><a href="sites-web.html">Création de sites web</a></li>
+            <li><a href="services-informatiques.html">Maintenance et services informatiques</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Keymel Systems</h2>
+          <ul>
+            <li><a href="index.html#diagnostic">Diagnostic gratuit</a></li>
+            <li><a href="a-propos.html">À propos</a></li>
+            <li><a href="realisations.html">Réalisations</a></li>
+            <li><a href="index.html#conseils">Conseils de sécurité</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Contact</h2>
+          <ul>
+            <li><a href="https://wa.me/237692806021" rel="noopener">WhatsApp&nbsp;: +237 6 92 80 60 21</a></li>
+            <li><a href="mailto:lynshatikeng002@gmail.com">lynshatikeng002@gmail.com</a></li>
+            <li>Douala, Cameroun</li>
+            <li>Lundi au vendredi, 8&nbsp;h – 17&nbsp;h</li>
+          </ul>
+        </div>
+      </div>
+      <div class="pied__bas">
+        <span>© 2026 Keymel Systems</span>
+        <a href="confidentialite.html">Confidentialité</a>
+        <a href="confidentialite.html#credits">Crédits photos</a>
+        <span>Ce site n'utilise ni cookies ni traceurs.</span>
+      </div>
+    </div>
+  </footer>
+
+  <a class="flottant" href="https://wa.me/237692806021?text=Bonjour%20Keymel%20Systems%2C%20je%20souhaite%20demander%20un%20diagnostic%20gratuit%20et%20des%20informations%20sur%20l%27audit%20et%20la%20s%C3%A9curisation." rel="noopener" aria-label="Écrire sur WhatsApp à propos de ce service">
+    <svg aria-hidden="true" focusable="false"><use href="#i-message"/></svg>
+    WhatsApp
+  </a>
+</body>
+</html>

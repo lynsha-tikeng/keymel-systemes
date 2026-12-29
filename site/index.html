@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Keymel Systems · Réseau, cloud et sécurité pour les PME de Douala</title>
+  <meta name="description" content="Réseau, cloud et sécurité pour les PME de Douala, par Lynsha Tikeng : audit, infrastructures, sites web, maintenance. Diagnostic gratuit.">
+  <meta name="theme-color" content="#0b1b33">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+
+  <!-- Adresse actuelle : https://www.keymel-systems.workers.dev (gratuite, Cloudflare).
+       Si vous achetez un nom de domaine, remplacez-la dans toutes les pages, sitemap.xml et robots.txt (voir README.md). -->
+  <link rel="canonical" href="https://www.keymel-systems.workers.dev/">
+
+  <!-- Aperçu lors d'un partage (WhatsApp, Facebook, LinkedIn) -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:site_name" content="Keymel Systems">
+  <meta property="og:title" content="Keymel Systems · Votre entreprise est-elle vraiment protégée ?">
+  <meta property="og:description" content="Réseau, cloud et sécurité pour les PME de Douala, par Lynsha Tikeng : audit, infrastructures, sites web, maintenance. Diagnostic gratuit.">
+  <meta property="og:url" content="https://www.keymel-systems.workers.dev/">
+  <meta property="og:image" content="https://www.keymel-systems.workers.dev/assets/img/partage.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Logo Keymel Systems : un pangolin enroulé autour d'une clé dorée">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="favicon.ico" sizes="32x32">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+
+  <link rel="preload" href="assets/fonts/sora-800.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/inter-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/main.js"></script>
+  <!-- Données structurées pour Google -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "@id": "https://www.keymel-systems.workers.dev/#entreprise",
+  "name": "Keymel Systems",
+  "description": "Réseau, cloud et sécurité pour les PME de Douala (Cameroun) : audit et sécurisation, infrastructures réseau et système, création de sites web, maintenance et services informatiques.",
+  "url": "https://www.keymel-systems.workers.dev/",
+  "logo": "https://www.keymel-systems.workers.dev/assets/img/icone-512.png",
+  "image": "https://www.keymel-systems.workers.dev/assets/img/partage.jpg",
+  "telephone": "+237692806021",
+  "email": "lynshatikeng002@gmail.com",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Douala",
+    "addressCountry": "CM"
+  },
+  "areaServed": {
+    "@type": "City",
+    "name": "Douala"
+  },
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday"
+      ],
+      "opens": "08:00",
+      "closes": "17:00"
+    }
+  ],
+  "founder": {
+    "@type": "Person",
+    "name": "Lynsha Tikeng",
+    "jobTitle": "Réseaux et sécurité informatique"
+  },
+  "sameAs": [
+    "https://www.linkedin.com/in/lynsha-keymel-tikeng-602520383"
+  ],
+  "knowsLanguage": "fr"
+}
+  </script>
+</head>
+<body>
+  <!-- Icônes : dessinées une fois ici, réutilisées dans la page avec <use href="#i-..."> -->
+  <svg xmlns="http://www.w3.org/2000/svg" class="visuellement-cache" aria-hidden="true" focusable="false">
+    <defs>
+      <symbol id="i-message" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 11.5a8.5 8.5 0 0 1-12.4 7.6L3.5 20.5l1.4-4.4A8.5 8.5 0 1 1 20.5 11.5z"/><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5l1-1.5-2-1-1 .8a4 4 0 0 1-1.8-1.8l.8-1-1-2z"/></symbol>
+      <symbol id="i-bouclier" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 5-3.4 8.2-8 9-4.6-.8-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></symbol>
+      <symbol id="i-coche" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></symbol>
+      <symbol id="i-wifi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 8.8a15 15 0 0 1 20 0"/><path d="M5.2 12.3a10.5 10.5 0 0 1 13.6 0"/><path d="M8.5 15.7a5.5 5.5 0 0 1 7 0"/><circle cx="12" cy="19.2" r="1"/></symbol>
+      <symbol id="i-nuage" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 19h10.5a4.5 4.5 0 0 0 .6-9A6.5 6.5 0 0 0 5.6 9.4 4.8 4.8 0 0 0 7 19z"/></symbol>
+      <symbol id="i-cadenas" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/><path d="M12 15v2"/></symbol>
+      <symbol id="i-site" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18"/><path d="M6.5 6.5h.01M9 6.5h.01"/><path d="M7 13h6M7 16h10"/></symbol>
+      <symbol id="i-poste" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></symbol>
+      <symbol id="i-sauvegarde" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="6" rx="8" ry="3"/><path d="M4 6v6c0 1.7 3.6 3 8 3s8-1.3 8-3V6"/><path d="M4 12v6c0 1.7 3.6 3 8 3s8-1.3 8-3v-6"/></symbol>
+      <symbol id="i-personne" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></symbol>
+      <symbol id="i-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></symbol>
+      <symbol id="i-tel" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></symbol>
+      <symbol id="i-lieu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></symbol>
+      <symbol id="i-horloge" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+      <symbol id="i-lien" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10v7M8 7v.01M12 17v-4a2.5 2.5 0 0 1 5 0v4M12 10v7"/></symbol>
+      <symbol id="i-rapport" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6M8 13h8M8 17h5"/></symbol>
+      <symbol id="i-alerte" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10.3 3.9L2 18a2 2 0 0 0 1.7 3h16.6a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/><path d="M12 9v4M12 17h.01"/></symbol>
+      <symbol id="i-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+      <symbol id="i-fermer" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+      <symbol id="i-serveur" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="7" rx="2"/><rect x="3" y="14" width="18" height="7" rx="2"/><path d="M7 6.5h.01M7 17.5h.01M11 6.5h6M11 17.5h6"/></symbol>
+      <symbol id="i-reglage" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h9M19 6h1M4 12h3M13 12h7M4 18h11M21 18h-1"/><circle cx="16" cy="6" r="2.5"/><circle cx="10" cy="12" r="2.5"/><circle cx="18" cy="18" r="2.5"/></symbol>
+      <symbol id="i-camera" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="13" height="12" rx="2"/><path d="M15 10l6-3v10l-6-3z"/><circle cx="8.5" cy="12" r="2.5"/></symbol>
+      <symbol id="i-outil" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></symbol>
+      <symbol id="i-fleche" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+      <symbol id="i-cadeau" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6"/><path d="M9 15l2 2 4-4"/></symbol>
+    </defs>
+  </svg>
+
+  <a class="lien-evitement" href="#contenu">Aller au contenu</a>
+
+  <!-- ================= EN-TÊTE (identique sur toutes les pages) ================= -->
+  <header class="entete">
+    <div class="conteneur entete__barre">
+      <a class="marque" href="index.html" aria-label="Keymel Systems, accueil">
+        <img src="assets/img/logo-fond-sombre.svg" alt="" width="40" height="40">
+        <span class="marque__nom" aria-hidden="true"><b>keymel</b> <span>systems</span></span>
+      </a>
+
+      <nav class="menu" id="menu" aria-label="Menu principal">
+        <ul>
+          <li class="a-sous-menu">
+            <a href="index.html#services">Services</a>
+            <ul class="sous-menu">
+              <li><a href="audit-securite.html"><svg aria-hidden="true" focusable="false"><use href="#i-bouclier"/></svg>Audit et sécurisation</a></li>
+              <li><a href="infrastructures.html"><svg aria-hidden="true" focusable="false"><use href="#i-serveur"/></svg>Infrastructures réseau et système</a></li>
+              <li><a href="sites-web.html"><svg aria-hidden="true" focusable="false"><use href="#i-site"/></svg>Création de sites web</a></li>
+              <li><a href="services-informatiques.html"><svg aria-hidden="true" focusable="false"><use href="#i-reglage"/></svg>Maintenance et services informatiques</a></li>
+            </ul>
+          </li>
+          <li><a href="index.html#diagnostic">Diagnostic gratuit</a></li>
+          <li><a href="a-propos.html">À propos</a></li>
+          <li><a href="realisations.html">Réalisations</a></li>
+          <li><a href="index.html#conseils">Conseils</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="entete__actions">
+        <a class="bouton-entete" href="https://wa.me/237692806021?text=Bonjour%20Keymel%20Systems%2C%20j%27ai%20une%20question." rel="noopener" aria-label="Écrire sur WhatsApp">
+          <svg aria-hidden="true" focusable="false"><use href="#i-message"/></svg>
+          <span class="bouton-entete__texte">WhatsApp</span>
+        </a>
+        <button class="menu-bouton" type="button" aria-controls="menu" aria-expanded="false" aria-label="Ouvrir le menu">
+          <svg class="icone-menu" aria-hidden="true" focusable="false"><use href="#i-menu"/></svg>
+          <svg class="icone-fermer" aria-hidden="true" focusable="false"><use href="#i-fermer"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="contenu">
+
+    <!-- ================= ACCUEIL : photo en fond, texte par-dessus ================= -->
+    <section class="accueil accueil--photo" id="accueil" aria-labelledby="titre-accueil">
+      <div class="fond-photo" aria-hidden="true"><img src="assets/img/photos/accueil-800.webp" srcset="assets/img/photos/accueil-800.webp 800w, assets/img/photos/accueil-1600.webp 1600w" sizes="100vw" width="1600" height="900" alt="" fetchpriority="high" decoding="async"></div>
+      <div class="conteneur accueil__contenu" data-profondeur>
+        <span class="surtitre">Keymel Systems · par Lynsha Tikeng</span>
+        <h1 id="titre-accueil">Votre entreprise <span class="insecable">est-elle</span> <em>vraiment</em> protégée&nbsp;?</h1>
+        <p class="accueil__phrase">Réseau, cloud et sécurité pour les PME de Douala. On regarde ensemble votre installation, puis on vous explique simplement quoi corriger, et dans quel ordre.</p>
+        <div class="accueil__boutons">
+          <a class="bouton bouton--or" href="https://wa.me/237692806021?text=Bonjour%20Keymel%20Systems%2C%20je%20souhaite%20demander%20un%20diagnostic%20gratuit%20pour%20mon%20entreprise." rel="noopener"><svg aria-hidden="true" focusable="false"><use href="#i-message"/></svg>Demander un diagnostic</a>
+          <a class="bouton bouton--contour" href="#services">Voir les services</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= ATOUTS (engagements, aucun chiffre inventé) ================= -->
+    <section class="atouts" aria-label="Nos engagements">
+      <ul class="conteneur atouts__liste">
+        <li class="atout"><svg aria-hidden="true" focusable="false"><use href="#i-cadeau"/></svg><div><strong>Diagnostic gratuit</strong><span>Sans engagement</span></div></li>
+        <li class="atout"><svg aria-hidden="true" focusable="false"><use href="#i-rapport"/></svg><div><strong>Rapport clair</strong><span>Écrit sans jargon</span></div></li>
+        <li class="atout"><svg aria-hidden="true" focusable="false"><use href="#i-cadenas"/></svg><div><strong>Confidentialité</strong><span>Rien n'est publié</span></div></li>
+        <li class="atout"><svg aria-hidden="true" focusable="false"><use href="#i-lieu"/></svg><div><strong>À Douala</strong><span>Lun.–ven., 8&nbsp;h – 17&nbsp;h</span></div></li>
+      </ul>
+    </section>
+
+    <!-- ================= LES 4 PÔLES (chacun a sa page) ================= -->
+    <section class="section" id="services" aria-labelledby="titre-services">
+      <div class="conteneur">
+        <div class="intro">
+          <span class="surtitre">Services</span>
+          <h2 id="titre-services">Quatre pôles, selon votre besoin</h2>
+          <p>Choisissez le problème qui vous ressemble. Chaque pôle a sa page, qui explique la solution en mots simples. Pas de prix affiché&nbsp;: devis selon vos besoins.</p>
+        </div>
+        <div class="grille-poles">
+          <article class="pole pole--or">
+            <div class="pole__image"><img src="assets/img/photos/audit-800.webp" srcset="assets/img/photos/audit-800.webp 800w, assets/img/photos/audit-1600.webp 1600w" sizes="(min-width: 720px) 50vw, 100vw" width="1600" height="900" alt="Cadenas doré posé sur un clavier d'ordinateur" loading="lazy" decoding="async"></div>
+            <div class="pole__corps">
+              <div class="pole__haut">
+                <svg aria-hidden="true" focusable="false"><use href="#i-bouclier"/></svg>
+                <h3><a href="audit-securite.html">Audit et sécurisation</a></h3>
+              </div>
+              <p class="pole__accroche">«&nbsp;Votre entreprise est-elle vraiment protégée&nbsp;?&nbsp;»</p>
+              <p>Un diagnostic gratuit pour faire le point, puis la sécurisation de vos serveurs, de vos accès et de votre Wi-Fi.</p>
+              <span class="pole__lien" aria-hidden="true">Voir ce pôle <svg aria-hidden="true" focusable="false"><use href="#i-fleche"/></svg></span>
+            </div>
+          </article>
+          <article class="pole pole--cyan">
+            <div class="pole__image"><img src="assets/img/photos/infra-800.webp" srcset="assets/img/photos/infra-800.webp 800w, assets/img/photos/infra-1600.webp 1600w" sizes="(min-width: 720px) 50vw, 100vw" width="1600" height="900" alt="Câbles réseau bleus branchés sur un panneau de brassage" loading="lazy" decoding="async"></div>
+            <div class="pole__corps">
+              <div class="pole__haut">
+                <svg aria-hidden="true" focusable="false"><use href="#i-serveur"/></svg>
+                <h3><a href="infrastructures.html">Infrastructures réseau et système</a></h3>
+              </div>
+              <p class="pole__accroche">«&nbsp;Internet coupé, activité à l'arrêt&nbsp;?&nbsp;»</p>
+              <p>La conception et l'installation de votre réseau, de votre Wi-Fi, de vos serveurs et de vos caméras, avec la gestion du projet incluse.</p>
+              <span class="pole__lien" aria-hidden="true">Voir ce pôle <svg aria-hidden="true" focusable="false"><use href="#i-fleche"/></svg></span>
+            </div>
+          </article>
+          <article class="pole pole--clair">
+            <div class="pole__image"><img src="assets/img/photos/web-800.webp" srcset="assets/img/photos/web-800.webp 800w, assets/img/photos/web-1600.webp 1600w" sizes="(min-width: 720px) 50vw, 100vw" width="1600" height="900" alt="Main tenant un smartphone qui affiche une application" loading="lazy" decoding="async"></div>
+            <div class="pole__corps">
+              <div class="pole__haut">
+                <svg aria-hidden="true" focusable="false"><use href="#i-site"/></svg>
+                <h3><a href="sites-web.html">Création de sites web</a></h3>
+              </div>
+              <p class="pole__accroche">«&nbsp;Vos clients vous cherchent sur Google. Vous trouvent-ils&nbsp;?&nbsp;»</p>
+              <p>Un site vitrine lisible sur téléphone, avec un bouton WhatsApp et un plan Google Maps, mis en ligne et suivi.</p>
+              <span class="pole__lien" aria-hidden="true">Voir ce pôle <svg aria-hidden="true" focusable="false"><use href="#i-fleche"/></svg></span>
+            </div>
+          </article>
+          <article class="pole pole--moyen">
+            <div class="pole__image"><img src="assets/img/photos/maintenance-800.webp" srcset="assets/img/photos/maintenance-800.webp 800w, assets/img/photos/maintenance-1600.webp 1600w" sizes="(min-width: 720px) 50vw, 100vw" width="1600" height="900" alt="Mains qui réparent une carte électronique" loading="lazy" decoding="async"></div>
+            <div class="pole__corps">
+              <div class="pole__haut">
+                <svg aria-hidden="true" focusable="false"><use href="#i-reglage"/></svg>
+                <h3><a href="services-informatiques.html">Maintenance et services informatiques</a></h3>
+              </div>
+              <p class="pole__accroche">«&nbsp;Encore une adresse @gmail pour votre entreprise&nbsp;?&nbsp;»</p>
+              <p>L'entretien et le dépannage de votre matériel, la configuration de vos équipements, et des outils professionnels&nbsp;: e-mails, sauvegardes, partage de fichiers.</p>
+              <span class="pole__lien" aria-hidden="true">Voir ce pôle <svg aria-hidden="true" focusable="false"><use href="#i-fleche"/></svg></span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= DIAGNOSTIC (offre d'entrée) : image + texte ================= -->
+    <section class="section section--claire" id="diagnostic" aria-labelledby="titre-diagnostic">
+      <div class="conteneur">
+        <div class="diagnostic">
+          <figure class="diagnostic__photo">
+            <img src="assets/img/photos/diagnostic-800.webp" srcset="assets/img/photos/diagnostic-800.webp 800w, assets/img/photos/diagnostic-1600.webp 1600w" sizes="(min-width: 880px) 45vw, 100vw" width="1600" height="1200" alt="Boîtier réseau allumé, câbles branchés" loading="lazy" decoding="async">
+            <span class="diagnostic__pastille">Gratuit</span>
+          </figure>
+          <div class="diagnostic__texte">
+            <!-- Diagnostic gratuit : choix de lancement. Pour le rendre payant plus tard,
+                 modifiez ce badge, les « points clés » de l'accueil et la 1re question fréquente. -->
+            <span class="badge">Offre d'entrée · Gratuit</span>
+            <h2 id="titre-diagnostic">Le diagnostic informatique et sécurité</h2>
+            <p>Avant de dépenser de l'argent, il faut savoir où sont les vrais risques. Le diagnostic fait le point sur votre informatique et vous remet un <strong>rapport clair</strong>&nbsp;: ce qui fonctionne bien, ce qui vous expose, et ce qu'il faut faire en priorité.</p>
+            <p>Le rapport est écrit pour un chef d'entreprise, pas pour un technicien. Il vous appartient&nbsp;: vous êtes libre de faire les travaux avec Keymel Systems, avec quelqu'un d'autre, ou plus tard.</p>
+            <a class="bouton bouton--or" href="https://wa.me/237692806021?text=Bonjour%20Keymel%20Systems%2C%20je%20souhaite%20demander%20un%20diagnostic%20gratuit%20pour%20mon%20entreprise." rel="noopener">
+              <svg aria-hidden="true" focusable="false"><use href="#i-message"/></svg>
+              Demander un diagnostic
+            </a>
+            <p class="lien-suite"><a href="audit-securite.html">Tout savoir sur l'audit et la sécurisation</a></p>
+          </div>
+        </div>
+        <h3 class="titre-petit diagnostic__sous-titre">Ce que le diagnostic regarde</h3>
+          <ul class="liste-verif">
+            <li><svg aria-hidden="true" focusable="false"><use href="#i-wifi"/></svg><div><strong>Internet et Wi-Fi</strong><span>Qui peut se connecter, et que se passe-t-il si la connexion tombe&nbsp;?</span></div></li>
+            <li><svg aria-hidden="true" focusable="false"><use href="#i-sauvegarde"/></svg><div><strong>Sauvegardes</strong><span>Vos fichiers importants existent-ils ailleurs que sur un seul ordinateur&nbsp;?</span></div></li>
+            <li><svg aria-hidden="true" focusable="false"><use href="#i-personne"/></svg><div><strong>Comptes et mots de passe</strong><span>Qui a accès à quoi, et ces accès sont-ils bien protégés&nbsp;?</span></div></li>
+            <li><svg aria-hidden="true" focusable="false"><use href="#i-poste"/></svg><div><strong>Ordinateurs et serveurs</strong><span>Mises à jour, antivirus, et équipements trop anciens.</span></div></li>
+            <li><svg aria-hidden="true" focusable="false"><use href="#i-mail"/></svg><div><strong>E-mails</strong><span>Adresse professionnelle ou personnelle, et risques de faux messages.</span></div></li>
+          </ul>
+      </div>
+    </section>
+
+    <!-- ================= DÉROULEMENT ================= -->
+    <section class="section section--nuit section--photo" id="deroulement" aria-labelledby="titre-deroulement">
+      <div class="fond-photo" aria-hidden="true"><img src="assets/img/photos/deroulement-800.webp" srcset="assets/img/photos/deroulement-800.webp 800w, assets/img/photos/deroulement-1600.webp 1600w" sizes="100vw" width="1600" height="900" alt="" loading="lazy" decoding="async"></div>
+      <div class="conteneur">
+        <div class="intro">
+          <span class="surtitre">Déroulement du diagnostic</span>
+          <h2 id="titre-deroulement">Quatre étapes simples</h2>
+          <p>Vous savez à chaque étape ce qui se passe, et vous gardez la décision.</p>
+        </div>
+        <ol class="etapes">
+          <li class="etape">
+            <h3>Échange</h3>
+            <p>Vous écrivez sur WhatsApp ou vous appelez. Vous expliquez votre activité et ce qui vous inquiète. On fixe ensemble un moment pour la visite.</p>
+          </li>
+          <li class="etape">
+            <h3>Visite</h3>
+            <p>Lynsha Tikeng vient dans vos locaux et observe votre réseau, vos ordinateurs et vos sauvegardes, en dérangeant le moins possible votre travail.</p>
+          </li>
+          <li class="etape">
+            <h3>Rapport</h3>
+            <p>Vous recevez un rapport clair, sans jargon. Les points sont classés du plus urgent au moins urgent.</p>
+          </li>
+          <li class="etape">
+            <h3>Plan d'action</h3>
+            <p>Vous recevez des propositions concrètes et un devis selon vos besoins. Vous choisissez ce que vous voulez faire, et quand.</p>
+          </li>
+        </ol>
+        <div class="deroulement__cta">
+          <a class="bouton bouton--or" href="https://wa.me/237692806021?text=Bonjour%20Keymel%20Systems%2C%20je%20souhaite%20demander%20un%20diagnostic%20gratuit%20pour%20mon%20entreprise." rel="noopener">
+            <svg aria-hidden="true" focusable="false"><use href="#i-message"/></svg>
+            Commencer par l'étape 1
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= À PROPOS (court) ================= -->
+    <section class="section section--claire" id="a-propos" aria-labelledby="titre-apropos">
+      <div class="conteneur apropos apropos--court">
+        <div class="apropos__photo">
+          <img src="assets/img/lynsha-tikeng.jpg" alt="Portrait de Lynsha Tikeng" width="240" height="240" loading="lazy" decoding="async">
+        </div>
+        <div class="apropos__texte">
+          <span class="surtitre">À propos</span>
+          <h2 id="titre-apropos">Lynsha Tikeng, réseaux et sécurité informatique</h2>
+          <p>Keymel Systems est présentée par Lynsha Tikeng, en Master professionnel ERIS à l'IUC Douala, associé à 3iL Limoges. Son expérience vient de stages en réseaux et en sécurité&nbsp;: maintenance réseau, traitement d'alertes de sécurité, audit réseau et Windows Server.</p>
+          <p>Son objectif&nbsp;: aider les PME de Douala à travailler avec une informatique fiable, et à comprendre ce qu'elles protègent.</p>
+          <a class="bouton bouton--nuit" href="a-propos.html">Découvrir le parcours <svg aria-hidden="true" focusable="false"><use href="#i-fleche"/></svg></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CONSEILS ================= -->
+    <section class="section" id="conseils" aria-labelledby="titre-conseils">
+      <div class="conteneur">
+        <div class="intro">
+          <span class="surtitre">Conseils</span>
+          <h2 id="titre-conseils">3 réflexes de sécurité à adopter dès aujourd'hui</h2>
+          <p>Gratuits, rapides, et utiles pour vous comme pour vos employés.</p>
+        </div>
+        <div class="grille-conseils">
+          <article class="conseil">
+            <figure class="conseil__image"><img src="assets/img/photos/momo-800.webp" srcset="assets/img/photos/momo-800.webp 800w, assets/img/photos/momo-1600.webp 1600w" sizes="(min-width: 880px) 33vw, 100vw" width="1600" height="1066" alt="Mains tenant un téléphone pendant un transfert d'argent" loading="lazy" decoding="async"><span class="conseil__icone"><svg aria-hidden="true" focusable="false"><use href="#i-tel"/></svg></span></figure>
+            <h3>1. Mobile Money&nbsp;: votre code reste secret</h3>
+            <ul>
+              <li>Ne donnez <strong>jamais</strong> votre code secret ni un code reçu par SMS, même à quelqu'un qui dit appeler de la part de votre opérateur.</li>
+              <li>«&nbsp;Je me suis trompé de numéro, renvoyez-moi l'argent&nbsp;»&nbsp;: vérifiez d'abord votre solde dans votre application ou au guichet, pas sur un SMS.</li>
+              <li>En cas de doute, raccrochez et appelez vous-même le service client officiel.</li>
+            </ul>
+          </article>
+          <article class="conseil">
+            <figure class="conseil__image"><img src="assets/img/photos/whatsapp-800.webp" srcset="assets/img/photos/whatsapp-800.webp 800w, assets/img/photos/whatsapp-1600.webp 1600w" sizes="(min-width: 880px) 33vw, 100vw" width="1600" height="1066" alt="Smartphone affichant WhatsApp, posé sur des billets de banque" loading="lazy" decoding="async"><span class="conseil__icone"><svg aria-hidden="true" focusable="false"><use href="#i-message"/></svg></span></figure>
+            <h3>2. Protégez votre compte WhatsApp</h3>
+            <ul>
+              <li>Activez la <strong>vérification en deux étapes</strong>&nbsp;: dans WhatsApp, Paramètres, puis Compte, puis Vérification en deux étapes. Choisissez un code à 6 chiffres que vous seul connaissez.</li>
+              <li>Ne partagez jamais le code à 6 chiffres reçu par SMS. Celui qui l'obtient peut prendre votre compte.</li>
+              <li>Un proche vous demande de l'argent en urgence&nbsp;? Appelez-le pour vérifier.</li>
+            </ul>
+          </article>
+          <article class="conseil">
+            <figure class="conseil__image"><img src="assets/img/photos/sauvegarde-800.webp" srcset="assets/img/photos/sauvegarde-800.webp 800w, assets/img/photos/sauvegarde-1600.webp 1600w" sizes="(min-width: 880px) 33vw, 100vw" width="1600" height="1066" alt="Disque dur posé sur une table" loading="lazy" decoding="async"><span class="conseil__icone"><svg aria-hidden="true" focusable="false"><use href="#i-sauvegarde"/></svg></span></figure>
+            <h3>3. Sauvegardez avant le problème</h3>
+            <ul>
+              <li>Gardez vos fichiers importants à <strong>au moins deux endroits</strong>&nbsp;: par exemple l'ordinateur et un service cloud.</li>
+              <li>Gardez une copie hors du bureau, en cas de vol, d'incendie ou d'inondation.</li>
+              <li>Vérifiez de temps en temps que vous savez <strong>récupérer</strong> un fichier depuis la sauvegarde.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= BANDEAU DOUALA ================= -->
+    <section class="section section--photo bandeau-douala" aria-labelledby="titre-douala">
+      <div class="fond-photo" aria-hidden="true"><img src="assets/img/photos/douala-800.webp" srcset="assets/img/photos/douala-800.webp 800w, assets/img/photos/douala-1600.webp 1600w" sizes="100vw" width="1600" height="900" alt="" loading="lazy" decoding="async"></div>
+      <div class="conteneur">
+        <span class="surtitre">Douala, Cameroun</span>
+        <h2 id="titre-douala">Basée à Douala, pour les entreprises de Douala</h2>
+        <p>Le diagnostic se fait dans vos locaux&nbsp;: on regarde votre installation réelle, pas un questionnaire.</p>
+        <a class="bouton bouton--or" href="https://wa.me/237692806021?text=Bonjour%20Keymel%20Systems%2C%20je%20souhaite%20demander%20un%20diagnostic%20gratuit%20pour%20mon%20entreprise." rel="noopener"><svg aria-hidden="true" focusable="false"><use href="#i-message"/></svg>Demander un diagnostic</a>
+        <p class="credit-photo">Photo&nbsp;: quartier Bessengue, Douala, par Edouard Tamba (Unsplash)</p>
+      </div>
+    </section>
+
+    <!-- ================= CONTACT ================= -->
+    <section class="section section--nuit" id="contact" aria-labelledby="titre-contact">
+      <div class="conteneur contact">
+        <div>
+          <span class="surtitre">Contact</span>
+          <h2 id="titre-contact">Demandez votre diagnostic</h2>
+          <p>Le plus simple&nbsp;: écrivez sur WhatsApp. Vous pouvez aussi remplir le formulaire de contact, qui prépare votre message pour vous.</p>
+          <div class="accueil__boutons">
+            <a class="bouton bouton--or" href="https://wa.me/237692806021?text=Bonjour%20Keymel%20Systems%2C%20je%20souhaite%20demander%20un%20diagnostic%20gratuit%20pour%20mon%20entreprise." rel="noopener"><svg aria-hidden="true" focusable="false"><use href="#i-message"/></svg>Demander un diagnostic</a>
+            <a class="bouton bouton--contour" href="contact.html">Remplir le formulaire</a>
+          </div>
+        </div>
+        <div>
+            <ul class="coordonnees">
+              <li><svg aria-hidden="true" focusable="false"><use href="#i-message"/></svg><div><small>WhatsApp</small><a href="https://wa.me/237692806021" rel="noopener">+237 6 92 80 60 21</a></div></li>
+              <li><svg aria-hidden="true" focusable="false"><use href="#i-tel"/></svg><div><small>Téléphone</small><a href="tel:+237692806021">+237 6 92 80 60 21</a></div></li>
+              <li><svg aria-hidden="true" focusable="false"><use href="#i-mail"/></svg><div><small>E-mail</small><a href="mailto:lynshatikeng002@gmail.com">lynshatikeng002@gmail.com</a></div></li>
+              <li><svg aria-hidden="true" focusable="false"><use href="#i-lien"/></svg><div><small>LinkedIn</small><a href="https://www.linkedin.com/in/lynsha-keymel-tikeng-602520383" rel="noopener">Lynsha Tikeng</a></div></li>
+              <li><svg aria-hidden="true" focusable="false"><use href="#i-lieu"/></svg><div><small>Lieu</small><span class="valeur">Douala, Cameroun</span></div></li>
+              <li><svg aria-hidden="true" focusable="false"><use href="#i-horloge"/></svg><div><small>Horaires</small><span class="valeur">Lundi au vendredi, 8&nbsp;h – 17&nbsp;h</span></div></li>
+            </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= PIED DE PAGE (identique sur toutes les pages) ================= -->
+  <footer class="pied">
+    <div class="conteneur">
+      <div class="pied__grille">
+        <div>
+          <a class="marque" href="index.html" aria-label="Keymel Systems, accueil">
+            <img src="assets/img/logo-fond-sombre.svg" alt="" width="40" height="40">
+            <span class="marque__nom" aria-hidden="true"><b>keymel</b> <span>systems</span></span>
+          </a>
+          <p>Réseau, cloud et sécurité pour les PME de Douala. Présenté par Lynsha Tikeng.</p>
+        </div>
+        <div>
+          <h2>Services</h2>
+          <ul>
+            <li><a href="audit-securite.html">Audit et sécurisation</a></li>
+            <li><a href="infrastructures.html">Infrastructures réseau et système</a></li>
+            <li><a href="sites-web.html">Création de sites web</a></li>
+            <li><a href="services-informatiques.html">Maintenance et services informatiques</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Keymel Systems</h2>
+          <ul>
+            <li><a href="index.html#diagnostic">Diagnostic gratuit</a></li>
+            <li><a href="a-propos.html">À propos</a></li>
+            <li><a href="realisations.html">Réalisations</a></li>
+            <li><a href="index.html#conseils">Conseils de sécurité</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Contact</h2>
+          <ul>
+            <li><a href="https://wa.me/237692806021" rel="noopener">WhatsApp&nbsp;: +237 6 92 80 60 21</a></li>
+            <li><a href="mailto:lynshatikeng002@gmail.com">lynshatikeng002@gmail.com</a></li>
+            <li>Douala, Cameroun</li>
+            <li>Lundi au vendredi, 8&nbsp;h – 17&nbsp;h</li>
+          </ul>
+        </div>
+      </div>
+      <div class="pied__bas">
+        <span>© 2026 Keymel Systems</span>
+        <a href="confidentialite.html">Confidentialité</a>
+        <a href="confidentialite.html#credits">Crédits photos</a>
+        <span>Ce site n'utilise ni cookies ni traceurs.</span>
+      </div>
+    </div>
+  </footer>
+
+  <a class="flottant" href="https://wa.me/237692806021?text=Bonjour%20Keymel%20Systems%2C%20je%20souhaite%20demander%20un%20diagnostic%20gratuit%20pour%20mon%20entreprise." rel="noopener" aria-label="Demander un diagnostic sur WhatsApp">
+    <svg aria-hidden="true" focusable="false"><use href="#i-message"/></svg>
+    Diagnostic
+  </a>
+</body>
+</html>
